@@ -1,0 +1,15 @@
+{
+  "defect_id": "DEFECT-001",
+  "purpose": "Intentionally unsafe fixture for demonstrating duplicate execution risk",
+  "message_id": "MSG-UNSAFE-001",
+  "correlation_id": "CORR-UNSAFE-001",
+  "sender": "planner",
+  "recipient": "executor",
+  "scope": "task:execute",
+  "first_delivery_ack": "dropped",
+  "planner_retry_uses_same_message_id": true,
+  "unsafe_receiver_behavior": "executes every delivery without an idempotency check",
+  "expected_unsafe_execution_count": 2,
+  "required_safe_execution_count": 1,
+  "note": "This is a defect reproduction specification, not a production payload. The implementation's regression test verifies the safe count is one."
+}

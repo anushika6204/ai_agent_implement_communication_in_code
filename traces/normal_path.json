@@ -1,0 +1,9 @@
+{
+  "message_id": "MSG-001",
+  "correlation_id": "CORR-001",
+  "status": "acknowledged",
+  "receiver": "executor",
+  "evidence_id": "EV-CORR-001-RECEIVE",
+  "reason": "accepted_once",
+  "replayed": false
+}

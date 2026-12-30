@@ -1,0 +1,10 @@
+{
+  "receiver": "executor",
+  "allowed_senders": ["planner"],
+  "allowed_scopes": ["task:execute"],
+  "max_age_seconds": 60,
+  "max_budget_units": 3,
+  "max_attempts": 2,
+  "max_steps": 2,
+  "max_output_chars": 2000
+}
